@@ -45,6 +45,7 @@ Retail_Store_SQL/
 │   └── test.md
 ├── report/
 │   ├── Retail_Store_Analytics_Report.pdf
+│   ├── Retail_Store_Analytics_Report.md
 │   └── report.md
 ├── DATA_PROFILE.md
 ├── LICENSE
@@ -79,6 +80,7 @@ The CSV files are loaded as text, investigated and turned into clean tables. Two
 The PDF report shows each question with its database, SQL query, result and answer.
 
 - Report: [Retail_Store_Analytics_Report.pdf](report/Retail_Store_Analytics_Report.pdf)
+- Same report in Markdown: [Retail_Store_Analytics_Report.md](report/Retail_Store_Analytics_Report.md)
 - What is inside: [report.md](report/report.md)
 
 ## Recommendations

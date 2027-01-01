@@ -2,6 +2,8 @@
 
 [Retail_Store_Analytics_Report.pdf](Retail_Store_Analytics_Report.pdf) is the client report. Every page has a border and a page number.
 
+[Retail_Store_Analytics_Report.md](Retail_Store_Analytics_Report.md) is the same report in Markdown, so it can be read directly on GitHub.
+
 | Section | What it contains |
 |---|---|
 | Summary | The database, the key findings and the recommendations, on one page |
